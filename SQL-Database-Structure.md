@@ -34,3 +34,10 @@ StandingOrders:
 
 | OrderID INTEGER PRIMARY KEY | AccountID INTEGER REFERENCES Accounts (AccountID) | LabelID INTEGER REFERENCES Labels (LabelID) | VK INTEGER | NK INTEGER | Description TEXT | OrderType INTEGER | NextDate INTEGER |
 |-----------------------------|---------------------------------------------------|---------------------------------------------|------------|------------|------------------|-------------------|------------------|
+
+***
+
+TemplateTransactions (TODO in the future):
+
+| TransactionTemplateID INTEGER PRIMARY KEY | Description TEXT | VK INTEGER | NK INTEGER | AccountID INTEGER REFERENCES Accounts (AccountID) | LabelID INTEGER REFERENCES Labels (LabelID) | TemplateName TEXT | TODO: Reverse transaction (bool, accountID) |
+|-------------------------------------------|------------------|------------|------------|---------------------------------------------------|---------------------------------------------|-------------------|---------------------------------------------|
