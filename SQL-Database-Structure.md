@@ -32,8 +32,16 @@ V2:
 
 Options:
 
+V1:
+
 | OptionID INTEGER PRIMARY KEY | OptionValue TEXT |
 |------------------------------|------------------|
+
+V2:
+
+| OptionID INTEGER PRIMARY KEY | OptionValue TEXT |
+|------------------------------|------------------|
+| 1                            | 2                |
 
 ***
 
