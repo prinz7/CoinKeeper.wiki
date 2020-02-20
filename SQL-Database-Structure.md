@@ -17,9 +17,15 @@ Labels:
 ***
 
 Transactions:
+V1:
 
 | TransactionID INTEGER PRIMARY KEY | Description TEXT | VK INTEGER | NK INTEGER | Day INTEGER | Month INTEGER | Year INTEGER | AccountID INTEGER REFERENCES Accounts (AccountID) | LabelID INTEGER REFERENCES Labels (LabelID) |
 |-----------------------------------|------------------|------------|------------|-------------|---------------|--------------|---------------------------------------------------|---------------------------------------------|
+
+V2:
+
+| TransactionID INTEGER PRIMARY KEY | Description TEXT | VK INTEGER | NK INTEGER | Day INTEGER | Month INTEGER | Year INTEGER | AccountID INTEGER REFERENCES Accounts (AccountID) | LabelID INTEGER REFERENCES Labels (LabelID) | ConnectedTransactionID INTEGER REFERENCES Transactions (TransactionID) |
+|-----------------------------------|------------------|------------|------------|-------------|---------------|--------------|---------------------------------------------------|---------------------------------------------|------------------------------------------------------------------------|
 
 ***
 
