@@ -43,12 +43,23 @@ V2:
 |------------------------------|------------------|
 | 1                            | 2                |
 
+V3:
+
+| OptionID INTEGER PRIMARY KEY | OptionValue TEXT |
+|------------------------------|------------------|
+| 1                            | 3                |
+
 ***
 
 StandingOrders:
 
 | OrderID INTEGER PRIMARY KEY | AccountID INTEGER REFERENCES Accounts (AccountID) | LabelID INTEGER REFERENCES Labels (LabelID) | VK INTEGER | NK INTEGER | Description TEXT | OrderType INTEGER | NextDate INTEGER |
 |-----------------------------|---------------------------------------------------|---------------------------------------------|------------|------------|------------------|-------------------|------------------|
+
+V3:
+
+| OrderID INTEGER PRIMARY KEY | AccountID INTEGER REFERENCES Accounts (AccountID) | LabelID INTEGER REFERENCES Labels (LabelID) | VK INTEGER | NK INTEGER | Description TEXT | OrderType INTEGER | NextDate INTEGER | ConnectedTransactionAccountID INTEGER REFERENCES Accounts (AccountID) |
+|-----------------------------|---------------------------------------------------|---------------------------------------------|------------|------------|------------------|-------------------|------------------|-----------------------------------------------------------------------|
 
 ***
 
